@@ -5,7 +5,7 @@ bundle && yarn
 ```
 Criar uma nova branch
 ```
-git checkout -n <branch_name>
+git checkout -b <branch_name>
 ```
 Efetuar commit
 ```
