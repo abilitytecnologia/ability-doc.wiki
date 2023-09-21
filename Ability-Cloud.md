@@ -20,3 +20,13 @@ Vá no arquivo app/controllers/index_controller.rb e cole o código
 def index
 end
 ```
+
+Abra o arquivo views/layouts/application.html.erb e cole o código abaixo dentro da tag <body> e antes da tag <%= yield %>
+
+```Ruby
+<span class="navbar-text">
+<% if user_signed_in? %>
+<%= button_to "Desconectar", destroy_user_session_path, method: :delete, class: "btn btn-danger" %>
+<% end %>
+</span>
+```
