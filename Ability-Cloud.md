@@ -3,6 +3,8 @@ Criar novo projeto e configurar database.yml
 seguir esse tutorial
 https://www.mintbit.com/blog/multitenant-rails-application-using-acts-as-tenant-and-devise
 
+Open application.rb in folder config and add the code bellow in class Application config.hosts = nil
+
 depois criar a página principal
 
 rails g controller index
@@ -30,3 +32,12 @@ Abra o arquivo views/layouts/application.html.erb e cole o código abaixo dentro
 <% end %>
 </span>
 ```
+
+Abra o arquivo routes.rb e defina a página principal
+
+```Ruby
+root "index#index"
+```
+
+Crie um novo projeto e defina um subdomínio
+http://127.0.0.1:3000/projects
